@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-21T19:36:49Z",
+  "updatedAt": "2026-12-22T02:56:55Z",
   "games": {
     "kart-wars": {
       "universeId": 9203438594,
-      "playing": 71,
-      "visits": 11607005
+      "playing": 103,
+      "visits": 11611521
     },
     "trackday": {
       "universeId": 1655411599,
-      "playing": 27,
-      "visits": 45880170
+      "playing": 15,
+      "visits": 45881309
     }
   }
 }
